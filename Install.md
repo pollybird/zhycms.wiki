@@ -1,22 +1,26 @@
-## 环境要求
+# 安装与初始化
+
+### 安装与初始化
+
+#### 环境要求
 
 - Python 3.9+
 - 数据库：MySQL 5.7+ / PostgreSQL 12+（生产推荐）/ SQLite（仅开发）
 
-> **⚠️ 警告：** **生产环境请使用 MySQL 或 PostgreSQL。**SQLite 不支持并发写入，容易锁表。
+> ⚠️ 生产环境请使用 MySQL 或 PostgreSQL。SQLite 不支持并发写入，容易锁表。
 
-## 安装步骤
+#### 安装步骤
 
-```bash
-git clone https://gitee.com/pollybird/zhycms
+```
+`git clone https://github.com/pollybird/zhycms
 cd zhycms
 python -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt -i https://pypi.tuna.tsinghua.edu.cn/simple
-python run.py
+python run.py`
 ```
 
-## 初始化向导
+#### 初始化向导
 
 首次访问 `http://127.0.0.1:5000` 自动跳转 `/admin/setup`，需配置：
 
@@ -24,12 +28,12 @@ python run.py
 - 数据库类型（MySQL / PostgreSQL / SQLite）
 - 演示数据：不生成 / 制造业 / 服务业 / Manufacturing (EN) / English Default
 
-## 数据库选择
+#### 数据库选择
 
 | 类型 | 说明 | 需填写 |
-|---|---|---|
+| --- | --- | --- |
 | **MySQL** | 生产首选，默认端口 3306 | 主机、端口、库名、用户名、密码 |
 | **PostgreSQL** | 生产可选，默认端口 5432 | 主机、端口、库名、用户名、密码 |
 | **SQLite** | 零配置，仅开发/测试 | 无 |
 
-> **说明：** 数据库 URI 优先级：环境变量 `ZHYCMS_DB_URI` > `instance/db_config.json` > 默认 SQLite。
+> 数据库 URI 优先级：环境变量 `ZHYCMS_DB_URI` > `instance/db_config.json` > 默认 SQLite。

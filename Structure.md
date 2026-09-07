@@ -1,5 +1,9 @@
-```bash
-zhycms/
+# 目录结构
+
+### 目录结构
+
+```
+`zhycms/
 ├── app/
 │   ├── admin/              # 后台模块
 │   ├── frontend/           # 前台模块
@@ -19,8 +23,13 @@ zhycms/
 ├── instance/               # 实例数据（数据库、配置、备份等）
 ├── requirements.txt
 ├── Dockerfile / docker-compose.yml
+├── docker/
+│   ├── install.sh           # 一键安装脚本
+│   ├── uninstall.sh         # 卸载脚本
+│   ├── entrypoint.sh        # 容器入口
+│   └── .env.example         # 环境变量模板
 ├── wsgi.py / run.py
-└── wiki.html               # 本手册
+└── wiki.html               # 本手册`
 ```
 
-> **说明：** `instance/` 存放数据库、配置、备份等敏感数据，已在 `.gitignore` 中排除，切勿提交到版本库。
+> `instance/` 存放数据库、配置、备份等敏感数据，已在 `.gitignore` 中排除，切勿提交到版本库。
