@@ -3,28 +3,28 @@
 基于 Flask 的轻量级企业网站 CMS — 快速入门 · 使用指南 · 扩展开发 · 运维进阶
 
 ## 目录
-- [[项目简介|Intro]]
-- [[特性一览|Features]]
-- [[目录结构|Structure]]
-- [[安装与初始化|Install]]
-- [[部署方式|Deploy]]
-- [[演示数据与行业主题|Demo]]
-- [[CMS 标识与网站标识|Identity]]
-- [[用户、角色与权限（RBAC）|Rbac]]
-- [[内容工作流与版本管理|Workflow]]
-- [[备份与恢复|Backup]]
-- [[表单消息通知|Notify]]
-- [[SEO 与站点性能|Seo]]
-- [[安全加固|Security]]
-- [[模板制作教程|Template]]
-- [[主题管理|ThemeMgr]]
-- [[插件机制|Plugins]]
-- [[REST 内容 API|Api]]
-- [[国际化|I18N]]
-- [[插件开发指南|PluginDev]]
-- [[v1.1 → v2.0 升级迁移|Upgrade]]
-- [[数据库迁移 (Alembic)|Alembic]]
-- [[全文搜索|Search]]
-- [[Docker 容器化部署|Docker]]
-- [[对象存储 OSS|Oss]]
-- [[Redis 缓存与 Session|Redis]]
+- [项目简介](Intro)
+- [特性一览](Features)
+- [目录结构](Structure)
+- [安装与初始化](Install)
+- [部署方式](Deploy)
+- [演示数据与行业主题](Demo)
+- [CMS 标识与网站标识](Identity)
+- [用户、角色与权限（RBAC）](Rbac)
+- [内容工作流与版本管理](Workflow)
+- [备份与恢复](Backup)
+- [表单消息通知](Notify)
+- [SEO 与站点性能](Seo)
+- [安全加固](Security)
+- [模板制作教程](Template)
+- [主题管理](ThemeMgr)
+- [插件机制](Plugins)
+- [REST 内容 API](Api)
+- [国际化](I18N)
+- [插件开发指南](PluginDev)
+- [v1.1 → v2.0 升级迁移](Upgrade)
+- [数据库迁移 (Alembic)](Alembic)
+- [全文搜索](Search)
+- [Docker 容器化部署](Docker)
+- [对象存储 OSS](Oss)
+- [Redis 缓存与 Session](Redis)

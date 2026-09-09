@@ -1,81 +1,81 @@
 ### 快速入门
 
-- [[项目简介|Intro]]
-- [[特性一览|Features]]
-- [[目录结构|Structure]]
-- [[安装与初始化|Install]]
-  - [[环境要求|InstallEnv]]
-  - [[安装步骤|InstallStep]]
-  - [[初始化向导|InstallSetup]]
-  - [[数据库选择|InstallDb]]
-- [[部署方式|Deploy]]
-  - [[开发模式|DeployDev]]
-  - [[生产部署|DeployProd]]
-  - [[Docker 部署|DeployDocker]]
-  - [[环境变量|DeployEnv]]
-- [[演示数据与主题|Demo]]
+- [项目简介](Intro)
+- [特性一览](Features)
+- [目录结构](Structure)
+- [安装与初始化](Install)
+  - [环境要求](Install)
+  - [安装步骤](Install)
+  - [初始化向导](Install)
+  - [数据库选择](Install)
+- [部署方式](Deploy)
+  - [开发模式](Deploy)
+  - [生产部署](Deploy)
+  - [Docker 部署](Deploy)
+  - [环境变量](Deploy)
+- [演示数据与主题](Demo)
 
 ### 使用指南
 
-- [[CMS 与网站标识|Identity]]
-- [[用户、角色与权限|Rbac]]
-- [[内容工作流与版本|Workflow]]
-- [[备份与恢复|Backup]]
-- [[表单消息通知|Notify]]
-- [[SEO 与站点性能|Seo]]
-  - [[伪静态 URL|SeoRewrite]]
-  - [[页面缓存与图片 ALT|SeoCache]]
-- [[安全加固|Security]]
-  - [[登录防暴破|SecLogin]]
-  - [[上传安全|SecUpload]]
-  - [[审计日志|SecAudit]]
+- [CMS 与网站标识](Identity)
+- [用户、角色与权限](Rbac)
+- [内容工作流与版本](Workflow)
+- [备份与恢复](Backup)
+- [表单消息通知](Notify)
+- [SEO 与站点性能](Seo)
+  - [伪静态 URL](Seo)
+  - [页面缓存与图片 ALT](Seo)
+- [安全加固](Security)
+  - [登录防暴破](Security)
+  - [上传安全](Security)
+  - [审计日志](Security)
 
 ### 扩展开发
 
-- [[模板制作教程|Template]]
-  - [[主题目录结构|TplTheme]]
-  - [[创建新主题|TplNew]]
-  - [[模板继承|TplBase]]
-  - [[全局变量|TplVars]]
-  - [[对象字段速查|TplObjs]]
-  - [[URL 与过滤器|TplUrl]]
-  - [[栏目级备选模板|TplColumn]]
-- [[主题管理|ThemeMgr]]
-- [[插件机制|Plugins]]
-  - [[架构总览|PlArch]]
-  - [[官方内置插件|PlOfficial]]
-  - [[插件管理页|PlUi]]
-  - [[上传/卸载/下载|PlPkg]]
-- [[REST 内容 API|Api]]
-- [[国际化|I18N]]
-  - [[后台配置|I18NConfig]]
-  - [[翻译工作流|I18NDev]]
-  - [[插件国际化|I18NPlugin]]
-  - [[内容级多语言（v2.5）|I18NContent]]
+- [模板制作教程](Template)
+  - [主题目录结构](Template)
+  - [创建新主题](Template)
+  - [模板继承](Template)
+  - [全局变量](Template)
+  - [对象字段速查](Template)
+  - [URL 与过滤器](Template)
+  - [栏目级备选模板](Template)
+- [主题管理](ThemeMgr)
+- [插件机制](Plugins)
+  - [架构总览](Plugins)
+  - [官方内置插件](Plugins)
+  - [插件管理页](Plugins)
+  - [上传/卸载/下载](Plugins)
+- [REST 内容 API](Api)
+- [国际化](I18N)
+  - [后台配置](I18N)
+  - [翻译工作流](I18N)
+  - [插件国际化](I18N)
+  - [内容级多语言（v2.5）](I18N)
 
 ### 插件开发实战
 
-- [[插件开发指南|PluginDev]]
-  - [[需求拆解|PdReq]]
-  - [[目录与 manifest|PdLayout]]
-  - [[PluginBase 入口|PdManifest]]
-  - [[数据模型|PdModels]]
-  - [[后台路由|PdAdmin]]
-  - [[前台蓝图|PdFrontend]]
-  - [[表单与上传|PdUpload]]
-  - [[前台导航|PdNav]]
-  - [[sitemap 贡献|PdSitemap]]
-  - [[全站搜索贡献（v2.5.2）|PdSearch]]
-  - [[REST API 扩展|PdApi]]
-  - [[生命周期管理|PdLifecycle]]
-  - [[自测清单|PdTest]]
-  - [[常见陷阱|PdCommon]]
+- [插件开发指南](PluginDev)
+  - [需求拆解](PluginDev)
+  - [目录与 manifest](PluginDev)
+  - [PluginBase 入口](PluginDev)
+  - [数据模型](PluginDev)
+  - [后台路由](PluginDev)
+  - [前台蓝图](PluginDev)
+  - [表单与上传](PluginDev)
+  - [前台导航](PluginDev)
+  - [sitemap 贡献](PluginDev)
+  - [全站搜索贡献（v2.5.2）](PluginDev)
+  - [REST API 扩展](PluginDev)
+  - [生命周期管理](PluginDev)
+  - [自测清单](PluginDev)
+  - [常见陷阱](PluginDev)
 
 ### 运维进阶
 
-- [[v1.1 → v2.0 升级|Upgrade]]
-- [[数据库迁移 (Alembic)|Alembic]]
-- [[全文搜索|Search]]
-- [[Docker 容器化|Docker]]
-- [[对象存储 OSS|Oss]]
-- [[Redis 缓存与 Session|Redis]]
+- [v1.1 → v2.0 升级](Upgrade)
+- [数据库迁移 (Alembic)](Alembic)
+- [全文搜索](Search)
+- [Docker 容器化](Docker)
+- [对象存储 OSS](Oss)
+- [Redis 缓存与 Session](Redis)
