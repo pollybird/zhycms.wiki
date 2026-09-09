@@ -17,7 +17,7 @@
 │   ├── plugin_system.py    # 插件运行时
 │   ├── plugin_api.py       # PluginBase 基类
 │   └── extensions.py       # 扩展初始化
-├── plugins/                # 插件目录（6 个官方内置）
+├── plugins/                # 插件目录（8 个官方内置）
 ├── migrations/             # Alembic 迁移脚本
 ├── docker/                 # Docker 部署辅助
 ├── instance/               # 实例数据（数据库、配置、备份等）

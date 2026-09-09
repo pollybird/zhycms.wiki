@@ -65,6 +65,7 @@
   - [[表单与上传|PdUpload]]
   - [[前台导航|PdNav]]
   - [[sitemap 贡献|PdSitemap]]
+  - [[全站搜索贡献（v2.5.2）|PdSearch]]
   - [[REST API 扩展|PdApi]]
   - [[生命周期管理|PdLifecycle]]
   - [[自测清单|PdTest]]
