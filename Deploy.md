@@ -25,26 +25,28 @@ python -m gunicorn -w 4 -b 0.0.0.0:5000 wsgi:app`
 
 #### Docker 部署
 
-一键安装（推荐，自动生成密钥与密码、配置镜像加速）：
+官方镜像已发布到 Docker Hub（`pollybird/zhycms`），开箱即用。一键安装（推荐，自动生成密钥与密码、配置镜像加速）：
 
 ```
 `bash docker/install.sh`
 ```
 
-或手动配置：
+或使用预构建镜像（无需本地构建）：
 
 ```
 `cp docker/.env.example .env
-# 编辑 .env 修改密钥和数据库密码
+# 编辑 .env 修改 SECRET_KEY 和数据库密码
 
-# MySQL 方案
-docker compose --profile mysql up -d
+# MySQL 8.4（镜像 pollybird/zhycms:mysql）
+docker compose -f docker-compose.mysql.yml up -d
 
-# PostgreSQL 方案
-docker compose --profile postgres up -d
+# PostgreSQL 16（镜像 pollybird/zhycms:postgresql）
+docker compose -f docker-compose.postgresql.yml up -d
 
 # 访问 http://localhost:5000 完成初始化`
 ```
+
+也可直接拉取镜像：`docker pull pollybird/zhycms:mysql`（或 `:postgresql` / `:latest`，三个 tag 指向同一镜像）。
 
 容器启动时自动执行：数据库迁移 → 恢复演示图片 → 编译 i18n → 启动 gunicorn。`instance/` 和上传目录通过 volume 持久化。卸载运行 `bash docker/uninstall.sh`。
 

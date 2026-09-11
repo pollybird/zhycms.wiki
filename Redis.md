@@ -26,7 +26,9 @@ export REDIS_URL=redis://:yourpassword@127.0.0.1:6379/0
 bash docker/install.sh
 # 自动在 .env 中写入 REDIS_URL，启动时携带 --profile redis
 
-# docker-compose 手动启动
+# 独立 compose 文件：取消注释文件中的 redis 服务块与 redis_data 卷
+# docker-compose.mysql.yml 或 docker-compose.postgresql.yml 内已预置（默认注释）
+# 也可用通用编排文件：
 docker compose --profile mysql --profile redis up -d`
 ```
 

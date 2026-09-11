@@ -22,7 +22,10 @@
 ├── docker/                 # Docker 部署辅助
 ├── instance/               # 实例数据（数据库、配置、备份等）
 ├── requirements.txt
-├── Dockerfile / docker-compose.yml
+├── Dockerfile
+├── docker-compose.yml                # 通用编排（--profile，本地构建）
+├── docker-compose.mysql.yml          # MySQL 独立编排（拉取 pollybird/zhycms:mysql）
+├── docker-compose.postgresql.yml     # PostgreSQL 独立编排（拉取 pollybird/zhycms:postgresql）
 ├── docker/
 │   ├── install.sh           # 一键安装脚本
 │   ├── uninstall.sh         # 卸载脚本

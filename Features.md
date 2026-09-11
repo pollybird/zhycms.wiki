@@ -11,7 +11,7 @@
 | 数据库迁移 | Flask-Migrate (Alembic)，支持回滚与插件迁移脚本 | v2.4 |
 | 全文搜索 | 默认 Whoosh + jieba，可选 Meilisearch；多语言检索、插件内容接入、SQL 兜底 | v2.4 |
 | 对象存储 OSS | 阿里云/腾讯云/七牛云，一键迁移，默认本地零变化 | v2.4 |
-| Docker 部署 | 多阶段构建，MySQL/PostgreSQL 一键启动 | v2.4 |
+| Docker 部署 | 官方镜像 pollybird/zhycms 已发布，MySQL/PostgreSQL 一键启动，支持本地构建 | v2.4 |
 | RBAC 权限 | 角色/权限点两级模型，菜单与按钮级授权，栏目级内容粒度 | v2.0 |
 | 内容工作流 | 草稿 → 待审核 → 已发布/已驳回，版本快照与对比还原 | v2.0 |
 | 审计日志 | 登录、配置变更、内容 CRUD 全量留痕，多维度检索 | v2.0 |
