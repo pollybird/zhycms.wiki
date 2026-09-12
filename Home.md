@@ -1,4 +1,4 @@
-# ZhyCMS 使用手册 v2.6.2
+# ZhyCMS 使用手册 v2.6.4
 
 基于 Flask 的轻量级企业网站 CMS — 快速入门 · 使用指南 · 扩展开发 · 运维进阶
 
@@ -19,6 +19,7 @@
 - [模板制作教程](Template)
 - [主题管理](ThemeMgr)
 - [插件机制](Plugins)
+- [前台用户中心](Member)
 - [REST 内容 API](Api)
 - [国际化](I18N)
 - [插件开发指南](PluginDev)

@@ -18,3 +18,7 @@
 | SEO 优化 | 伪静态、sitemap、robots.txt、页面缓存、图片默认 ALT | v2.0 |
 | 表单收集 | 可视化表单设计，提交后邮件/企微实时通知 | v2.0 |
 | 备份恢复 | MySQL/PostgreSQL/JSON 三种方式，一键备份与恢复 | v2.0 |
+| API 鉴权 | JWT（access/refresh 双 token）+ 静态 Token 双轨兼容，flask-limiter 速率限制 | v2.6.3 |
+| 行业主题扩充 | 教育（亮色调）、餐饮（暖色调）两套主题及配套演示数据 | v2.6.3 |
+| 前台会员体系 | 社区插件 member：注册/登录/资料/改密/找回密码、微信/QQ 一键登录、短信验证码登录、注册协议、栏目会员可见性 | v2.6.4 |
+| 插件依赖治理 | manifest.json 支持 requires/extends/min_core_version，启用强校验 + 禁用反向依赖校验 | v2.6.4 |

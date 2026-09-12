@@ -50,9 +50,19 @@ manifest.json：
   "description": "招聘岗位发布与在线求职申请...",
   "author": "ZhyCMS 社区示例",
   "builtin": false,
-  "min_core_version": "2.2.0"
+  "min_core_version": "2.6.4",
+  "requires": [],
+  "extends": ""
 }
 ```
+
+v2.6.4 起，`manifest.json` 支持三个依赖相关字段（均可选）：
+
+- **`requires`**（`string[]`）：启用前必须已启用的依赖插件 slug 列表。
+- **`extends`**（`string`）：父插件 slug，本插件基于其二次开发，父插件须已安装且已启用。
+- **`min_core_version`**（`string`）：最低核心 CMS 版本，低于此值拒绝启用。
+
+启用时系统按 **最低核心版本 → requires → extends** 顺序强校验，不满足则拒绝启用；禁用被依赖的插件也会被拦截。详见项目根目录 `PLUGIN_DEPENDENCIES.md`。
 
 #### 3. PluginBase 入口（__init__.py）
 

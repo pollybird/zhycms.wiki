@@ -34,3 +34,5 @@ pip install -r requirements.txt
 
 - **v2.2.x → v2.3.0**：无数据库变更，覆盖代码即可；首次启动自动启用表单插件一次。
 - **v2.3.x → v2.4.0**：覆盖代码 + 装依赖；首次启动自动 stamp Alembic baseline 并执行增量迁移。
+- **v2.6.2 → v2.6.3**：无数据库变更，覆盖代码 + 装依赖（Flask-JWT-Extended、Flask-Limiter）即可。
+- **v2.6.3 → v2.6.4**：需执行迁移 `0008`（`columns.member_only` 列），无新增依赖；可选启用 member 插件（首次启用自动建 3 张会员表）。插件系统新增 `requires`/`extends`/`min_core_version` 强校验，现有插件无需改动。
