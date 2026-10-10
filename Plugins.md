@@ -21,6 +21,7 @@
 | oss_storage | 对象存储 | 阿里云/腾讯云/七牛云；v2.4 新增 |
 | recruit | 招聘管理 | `recruit_jobs()`；`/job-<id>.html`；简历上传；全站搜索提供者 |
 | auto_translate | 一键翻译 | 编辑页多语言 Tab 一键调用百度/有道/Google/DeepSeek 翻译；v2.5.2 新增 |
+| db_migrator | 数据库迁移 | 后台把 SQLite 开发库一键迁移到 MySQL/PostgreSQL：建表、按外键依赖逐表复制、PostgreSQL 重置序列、同步 Alembic 版本号；目标库非空保护、连接测试、迁移后免重启热切换；v3.1.0 新增（默认不启用） |
 | member | 前台用户中心 | 注册/登录/资料/改密/找回密码、微信/QQ 一键登录、短信验证码登录、注册协议、栏目会员可见性；v2.6.4 新增（社区插件，`builtin=false`） |
 
 #### 插件依赖、继承与最低版本校验（v2.6.4）
