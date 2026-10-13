@@ -2,6 +2,8 @@
 
 ### v1.1 → v2.0 升级迁移
 
+> **v3.1.1 → v3.1.2（2026-10-13）速览**：**安全修复版本**（GitCode issue #2 五项中危 M1-M5）：表单整数输入保护（`safe_int`）、上传子目录白名单（`_safe_sub_dir` 二次校验防 `../` 穿越到任意目录写文件）、CKEditorFuncNum 反射型 XSS 防护（仅 `^\d{1,6}$` + `html.escape`）、SVG 上传管控（默认 `upload_allow_svg=off`，开启后内容嗅探拒绝 `<script>`/`onload=`/`<foreignObject>` 等 + 512KB 大小上限 + `.svg` 静态响应附加 sandbox CSP 兜底）、登录验证码一次性消费（无论密码对错先 `session.pop('captcha')` 杜绝同码复用枚举密码）。**无数据库结构变更、无新增依赖，覆盖代码重启即可**；曾使用 SVG 作为 LOGO 的站点需到后台「上传安全」勾选「允许上传 SVG」。详见项目根目录 `UPGRADE.md` 与 `CHANGELOG.md`。
+
 > **v3.0.x → v3.1.0（2026-10-10）速览**：新增官方内置插件 `db_migrator`（数据库迁移，**默认不启用**），后台一键把 SQLite 开发库迁移到 MySQL/PostgreSQL（建表、按外键依赖逐表复制、PostgreSQL 重置序列、同步 Alembic 版本号），支持迁移后免重启热切换；修复文章批量操作不更新搜索索引、后台用户管理表单字段脱节问题。**无数据库结构变更、无新增依赖，覆盖代码重启即可**；需用迁移插件请在「插件管理」中手动启用。详见项目根目录 `UPGRADE.md` 与 `CHANGELOG.md`。
 
 运行 v1.1 及更早版本升级到 v2.0+ 前，请务必阅读项目根目录 **UPGRADE.md**。本章为速览。
