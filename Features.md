@@ -9,7 +9,7 @@
 | 国际化 i18n | Flask-Babel 中英文切换 + 内容级多语言（v2.5），插件独立翻译域，结构化字段多语言（v2.5.2） | v2.3 |
 | 一键翻译 | 编辑页多语言 Tab 一键调用百度/有道/Google/DeepSeek 翻译回填 | v2.5.2 |
 | 数据库迁移 | Flask-Migrate (Alembic)，支持回滚与插件迁移脚本 | v2.4 |
-| 全文搜索 | 默认 Whoosh + jieba，可选 Meilisearch；多语言检索、插件内容接入、SQL 兜底 | v2.4 |
+| 全文搜索 | 默认 Tantivy + pkuseg 中文分词，可选 Meilisearch；多语言检索、插件内容接入、SQL 兜底 | v2.4 |
 | 对象存储 OSS | 阿里云/腾讯云/七牛云，一键迁移，默认本地零变化 | v2.4 |
 | Docker 部署 | 官方镜像 pollybird/zhycms 已发布，MySQL/PostgreSQL 一键启动，支持本地构建 | v2.4 |
 | RBAC 权限 | 角色/权限点两级模型，菜单与按钮级授权，栏目级内容粒度 | v2.0 |

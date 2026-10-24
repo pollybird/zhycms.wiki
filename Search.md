@@ -8,7 +8,7 @@
 
 | 后端 | 依赖 | 适用 | 默认 |
 | --- | --- | --- | --- |
-| **Whoosh + jieba** | 纯 Python | 中小站点，零外部服务 | ✅ |
+| **Tantivy + pkuseg** | Rust 内核（tantivy-py）+ spacy-pkuseg 分词 | 中小站点，零外部服务 | ✅ |
 | **Meilisearch** | 独立进程 | 文章 > 5 万的大型站点 | 可选 |
 | **SQL LIKE** | 无 | 索引未建、故障或零命中兜底 | 自动 |
 
@@ -25,7 +25,7 @@
 
 开启内容级多语言后，搜索**按当前语言检索对应语言的内容**，三个后端均已适配：
 
-- **Whoosh**：按语言分索引目录 `instance/search_index/<locale>/`；**Meilisearch**：按语言分索引 `zhycms_articles_<locale>`
+- **Tantivy**：按语言分索引目录 `instance/search_index/<locale>/`；**Meilisearch**：按语言分索引 `zhycms_articles_<locale>`
 - 每篇内容对每种语言写入一份索引，内容经 `t_field` 解析——有翻译用翻译、无翻译回退默认语言（未翻译内容不会因切语言而搜不到）
 - 搜索结果的标题、摘要、栏目名均随当前语言显示；前台 `/search` 按 `?lang=xx` / session 自动选索引
 - 该语言索引尚未建立时自动回退默认语言索引；i18n 关闭时仅维护默认语言单一索引，行为不变

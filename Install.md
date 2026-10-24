@@ -4,7 +4,7 @@
 
 #### 环境要求
 
-- Python 3.9+
+- Python 3.10+（CI 覆盖 3.10 / 3.11 / 3.12 / 3.13，3.14 实验性）
 - 数据库：MySQL 5.7+ / PostgreSQL 12+（生产推荐）/ SQLite（仅开发）
 
 > ⚠️ 生产环境请使用 MySQL 或 PostgreSQL。SQLite 不支持并发写入，容易锁表。
