@@ -2,7 +2,7 @@
 
 ### v1.1 → v2.0 升级迁移
 
-> **v3.1.3 → v3.1.4（2026-10-24）速览**：**依赖腐化专项治理版本**：全文搜索引擎从停更的 Whoosh + jieba 切换为活跃维护的 **Tantivy（Rust 内核）+ pkuseg 中文分词（spacy-pkuseg）**，索引仅存 uid/类型/ID、结果回库取原文（水合），升级后首次启动自动后台重建索引（重建期间回退 SQL LIKE）；redis 约束放宽至 `>=5.0,<9.0`；CI 矩阵扩展 Python 3.13（必过）/ 3.14（实验性）。**有数据迁移 `0010`（自动改写引擎标识），无数据库结构变更**；注意 pkuseg 模型首次初始化需联网下载约 60MB（离线预置方法与 Docker 内置预热见 `UPGRADE.md`）。详见项目根目录 `UPGRADE.md` 与 `CHANGELOG.md`。
+> **v3.1.3 → v3.1.4（2026-10-24）速览**：**依赖腐化专项治理版本**：全文搜索引擎从停更的 Whoosh + jieba 切换为活跃维护的 **Tantivy（Rust 内核）+ pkuseg 中文分词（spacy-pkuseg）**，索引仅存 uid/类型/ID、结果回库取原文（水合），升级后首次启动自动后台重建索引（重建期间回退 SQL LIKE）；redis 约束放宽至 `>=5.0,<9.0`；CI 矩阵扩展 Python 3.13（必过）/ 3.14（实验性）。**有数据迁移 `0010`（自动改写引擎标识），无数据库结构变更**；注意 pkuseg 模型首次初始化需联网下载约 60MB（模型地址：https://github.com/explosion/spacy-pkuseg/releases/download/v0.0.26/spacy_ontonotes.zip，国内可用 ghfast.top 镜像；离线预置方法与 Docker 内置预热见 `UPGRADE.md`）。详见项目根目录 `UPGRADE.md` 与 `CHANGELOG.md`。
 
 > **v3.1.2 → v3.1.3（2026-10-15）速览**：**性能与并发健壮性版本**（GitCode issue #3 四项中危 M7-M10）：Setting 请求级整表缓存（同请求首查建映射、后续读零 SQL，`set()` 写后失效）、浏览量缓存累加 + 周期（60s）/阈值（200 次）合并回库（消除逐请求写事务，并修复整页缓存命中时计数不增长）、首页 N+1 治理（9 个行业区块收口 3 条 SQL + 栏目树请求级缓存）、用户名唯一性竞态兜底（并发重名捕获 `IntegrityError` 回退「用户名已存在」而非 500）。**无数据库结构变更、无新增依赖，覆盖代码重启即可**；注意浏览量统计语义变为近似值（误差窗口 ≤ 60s 或 200 次）。详见项目根目录 `UPGRADE.md` 与 `CHANGELOG.md`。
 
