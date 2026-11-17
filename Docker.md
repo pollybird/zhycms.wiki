@@ -2,7 +2,7 @@
 
 ### Docker 容器化部署
 
-官方镜像已发布到 **Docker Hub**（`pollybird/zhycms`）、**GitHub Container Registry**（`ghcr.io/pollybird/zhycms`）和 **阿里云 ACR**（`crpi-9u7ztjb0thx22k1a.cn-hangzhou.personal.cr.aliyuncs.com/pollybird/zhycms`），当前版本 **v3.1.4**，开箱即用，无需本地构建。
+官方镜像已发布到 **Docker Hub**（`pollybird/zhycms`）、**GitHub Container Registry**（`ghcr.io/pollybird/zhycms`）和 **阿里云 ACR**（`crpi-9u7ztjb0thx22k1a.cn-hangzhou.personal.cr.aliyuncs.com/pollybird/zhycms`），当前版本 **v3.2.6**，开箱即用，无需本地构建。
 
 #### 一键安装（推荐）
 
@@ -32,9 +32,9 @@ docker compose -f docker-compose.postgresql.yml up -d`
 ```
 
 也可单独拉取镜像：
-- Docker Hub：`docker pull pollybird/zhycms:mysql`（或 `:postgresql` / `:latest` / `:v3.1.4`）
-- GitHub GHCR：`docker pull ghcr.io/pollybird/zhycms:mysql`（或 `:postgresql` / `:latest` / `:v3.1.4`）
-- 阿里云 ACR（国内推荐）：`docker pull crpi-9u7ztjb0thx22k1a.cn-hangzhou.personal.cr.aliyuncs.com/pollybird/zhycms:mysql`（或 `:postgresql` / `:latest` / `:v3.1.4`）
+- Docker Hub：`docker pull pollybird/zhycms:mysql`（或 `:postgresql` / `:latest` / `:v3.2.6`）
+- GitHub GHCR：`docker pull ghcr.io/pollybird/zhycms:mysql`（或 `:postgresql` / `:latest` / `:v3.2.6`）
+- 阿里云 ACR（国内推荐）：`docker pull crpi-9u7ztjb0thx22k1a.cn-hangzhou.personal.cr.aliyuncs.com/pollybird/zhycms:mysql`（或 `:postgresql` / `:latest` / `:v3.2.6`）
 
 三个 tag（`mysql` / `postgresql` / `latest`）指向同一镜像，内置 MySQL + PostgreSQL 驱动，通过 `ZHYCMS_DB_URI` 切换数据库。GHCR 镜像默认与 GitHub 账号关联，如需匿名拉取请到 GitHub Packages 页面将可见性改为 Public。
 
@@ -53,7 +53,7 @@ docker compose --profile postgres up -d   # PostgreSQL 方案`
 
 #### 镜像特点
 
-- **已发布到多镜像源**：Docker Hub（`pollybird/zhycms`）、GitHub GHCR（`ghcr.io/pollybird/zhycms`）、阿里云 ACR（`crpi-9u7ztjb0thx22k1a.cn-hangzhou.personal.cr.aliyuncs.com/pollybird/zhycms`），均提供 `mysql` / `postgresql` / `latest` / `v3.1.4` 四个 tag（同一镜像，内置 MySQL + PostgreSQL 驱动，通过 `ZHYCMS_DB_URI` 切换）。
+- **已发布到多镜像源**：Docker Hub（`pollybird/zhycms`）、GitHub GHCR（`ghcr.io/pollybird/zhycms`）、阿里云 ACR（`crpi-9u7ztjb0thx22k1a.cn-hangzhou.personal.cr.aliyuncs.com/pollybird/zhycms`），均提供 `mysql` / `postgresql` / `latest` / `v3.2.6` 四个 tag（同一镜像，内置 MySQL + PostgreSQL 驱动，通过 `ZHYCMS_DB_URI` 切换）。
 - **多阶段构建**：builder 阶段编译依赖，runtime 阶段基于 `python:3.12-slim`，体积约 495MB。
 - **非 root 运行**：uid 1000 的 `zhycms` 用户，增强安全性。
 - **自动初始化**：entrypoint.sh 执行迁移 → 恢复演示图 → 编译 i18n → 启动 gunicorn。
